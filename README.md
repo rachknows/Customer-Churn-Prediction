@@ -109,4 +109,5 @@ It represents a realistic ML workflow and serves as a strong foundation for more
 Open the notebook and run the cells sequentially:
 
 
-customer_churn_prediction_ml.ipynb
+customer_churn_ml.ipynb
+
